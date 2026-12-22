@@ -1,0 +1,243 @@
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+.home {
+    height: 100vh;
+    width: 100%;
+    background-color: #0162be;
+    font-family: "Roboto", sans-serif;
+    color: #fff;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 7rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    color: #fff;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+}
+
+nav ul li {
+    margin: 0 1rem;
+}
+
+nav img{
+  width: 50px;
+  height: 50px;
+  margin-top: 5px;
+}
+.pepsi-can {
+    width: 100px;
+    height: 150px;
+    margin-left: 20px;
+}
+.social {
+    margin-top: 50px;
+}
+.social > a  {
+    color: #fff;
+}
+.content {
+    display: flex;
+    margin: 0 7rem;
+    margin-top: 30px;
+}
+
+p {
+    margin-bottom: 20px;
+}
+
+span {
+    font-weight: 900;
+}
+
+.btn {
+    background-color: white;
+    text-decoration: none;
+    padding: 10px;
+    color: rgb(8, 105, 242);
+    border-radius: 20px;
+    transition: all 0.5s ease-out;
+}
+
+.btn:hover {
+    background-color: transparent;
+    border: #fff solid 2px;
+    color: #fff;
+}
+
+.can {
+    width: 50px;
+    height: 40px;
+    display: block;
+    margin: auto;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== Tablet Responsive ===== */
+@media (max-width: 992px) {
+
+    nav {
+        margin: 0 3rem;
+    }
+
+    nav ul {
+        padding: 0;
+    }
+
+    nav ul li {
+        margin: 0 0.6rem;
+    }
+
+    .content {
+        margin: 0 3rem;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .content-text {
+        max-width: 55%;
+    }
+
+    .pepsi-can {
+        width: 130px;
+        height: auto;
+        margin-left: 0;
+    }
+
+    .can {
+        margin-top: 0;
+    }
+
+}
+
+/* ===== Mobile Responsive ===== */
+@media (max-width: 600px) {
+
+    .home {
+        height: auto;
+        min-height: 100vh;
+        padding-bottom: 20px;
+    }
+
+    nav {
+        margin: 0;
+        padding: 15px 15px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav img {
+        width: 45px;
+        height: 45px;
+    }
+
+    nav ul {
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav ul li {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    .content {
+        margin: 35px 20px 0;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .content-text {
+        max-width: 100%;
+    }
+
+    .content-text h1 {
+        font-size: 35px;
+    }
+
+    .content-text p {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-top: 15px;
+    }
+
+    .btn {
+        display: inline-block;
+        font-size: 12px;
+    }
+
+    .pepsi-can {
+        width: 140px;
+        height: auto;
+        margin: 0;
+    }
+
+    .social {
+        margin-top: 0;
+        display: flex;
+        gap: 25px;
+        font-size: 20px;
+    }
+
+    .can {
+        width: 110px;
+        height: auto;
+        margin: 30px auto 0;
+    }
+
+}
+
+/* ===== Small Mobile ===== */
+@media (max-width: 380px) {
+
+    nav ul {
+        gap: 9px;
+    }
+
+    nav ul li {
+        font-size: 11px;
+    }
+
+    .content-text h1 {
+        font-size: 30px;
+    }
+
+    .pepsi-can {
+        width: 120px;
+    }
+
+}
+
+
+
